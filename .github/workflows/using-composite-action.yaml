@@ -1,16 +1,16 @@
 name: Using Composite Action
 on: workflow_dispatch
 jobs:
-  get-install-build:
+  install-build:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout repository
         uses: actions/checkout@v7
       - name: Use composite action
-        uses: ./.github/actions/get-install-build
+        uses: ./.github/actions/install-build
   deploy:
     runs-on: ubuntu-latest
-    needs: get-install-build
+    needs: install-build
     steps:
       - name: Deploy
         run: echo "Deploying project..."

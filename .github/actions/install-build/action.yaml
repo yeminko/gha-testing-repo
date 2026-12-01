@@ -1,5 +1,5 @@
-name: Get Install Build
-description: Get the code, install dependencies, and build the project
+name: Install Build
+description: Install dependencies and build the project
 runs:
   using: "composite"
   steps:
