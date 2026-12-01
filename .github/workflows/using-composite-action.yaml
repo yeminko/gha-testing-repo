@@ -4,6 +4,8 @@ jobs:
   get-install-build:
     runs-on: ubuntu-latest
     steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
       - name: Use composite action
         uses: ./.github/actions/get-install-build
   deploy:

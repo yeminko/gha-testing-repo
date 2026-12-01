@@ -3,9 +3,6 @@ description: Get the code, install dependencies, and build the project
 runs:
   using: "composite"
   steps:
-    - name: Checkout code
-      uses: actions/checkout@v7
-
     - name: Install dependencies
       run: npm install
       shell: bash
