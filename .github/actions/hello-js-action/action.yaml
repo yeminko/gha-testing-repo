@@ -1,0 +1,16 @@
+name: "Simple Greeter"
+description: "Greets someone and outputs the current time"
+
+inputs:
+  who-to-greet:
+    description: "Name of the person to greet"
+    required: false
+    default: "World"
+
+outputs:
+  greeting-time:
+    description: "ISO timestamp when the greeting ran"
+
+runs:
+  using: "node24"
+  main: "dist/index.js"
