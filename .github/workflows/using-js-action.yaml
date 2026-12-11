@@ -1,0 +1,16 @@
+name: Using JS Action
+on: workflow_dispatch
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v7
+      - name: Run custom JS action
+        id: greeter
+        uses: ./.github/actions/hello-js-action
+        with:
+          who-to-greet: "Alex"
+
+      - name: Print out from previous step
+        run: echo "Greeted at ${{steps.greeter.outputs.greeting-time}}"
