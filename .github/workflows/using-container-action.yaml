@@ -10,7 +10,7 @@ jobs:
 
       - name: Run greet action
         id: greet
-        uses: ./hello-container-action
+        uses: ./.github/actions/hello-container-action
         with:
           who-to-greet: "Mona the Octocat"
 
