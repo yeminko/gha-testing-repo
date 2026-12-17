@@ -1,0 +1,19 @@
+name: Using Container Action
+on: workflow_dispatch
+
+jobs:
+  greet_job:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v7
+
+      - name: Run greet action
+        id: greet
+        uses: ./hello-container-action
+        with:
+          who-to-greet: "Mona the Octocat"
+
+      - name: Print output
+        run: |
+          echo "Output was: ${{ steps.greet.outputs.greeting }}"

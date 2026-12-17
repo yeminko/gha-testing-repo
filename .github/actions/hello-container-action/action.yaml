@@ -1,0 +1,13 @@
+name: "Greet"
+description: "Greet someone and return a timestamp"
+inputs:
+  who-to-greet:
+    description: "Who to greet"
+    required: true
+    default: "World"
+outputs:
+  greeting:
+    description: "The generated greeting message"
+runs:
+  using: "docker"
+  image: "Dockerfile"
