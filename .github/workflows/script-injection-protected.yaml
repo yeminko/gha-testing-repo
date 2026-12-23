@@ -1,0 +1,11 @@
+name: Script Injection Protected Workflow
+on:
+  issues:
+    types: [opened]
+jobs:
+  greet:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+        run: echo "Thanks for opening $ISSUE_TITLE"
